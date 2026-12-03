@@ -1,0 +1,5 @@
+Candidate 01
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Electronics Intern. Worked on projects involving Excel, Linux, data visualization.
+Skills: Excel, Linux, data visualization, SQL, MATLAB, communication, scikit-learn, ETL, Power BI, pandas, Tableau, React, machine learning, Photoshop.
+Projects: Built an end-to-end project using Photoshop and Excel; presented findings to stakeholders.

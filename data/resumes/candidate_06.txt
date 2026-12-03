@@ -1,0 +1,5 @@
+Candidate 06
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Business Analyst Intern. Worked on projects involving SQL, Excel, CSS.
+Skills: SQL, Excel, CSS, data visualization, React, ETL, scikit-learn, pandas, Python, C++, Linux.
+Projects: Built an end-to-end project using Linux and SQL; presented findings to stakeholders.

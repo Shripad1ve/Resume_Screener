@@ -1,0 +1,5 @@
+Candidate 18
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Data Analyst Intern. Worked on projects involving Verilog, data visualization, scikit-learn.
+Skills: Verilog, data visualization, scikit-learn, Excel, AWS, Photoshop, machine learning, Azure, Java, CSS, Power BI.
+Projects: Built an end-to-end project using Power BI and Verilog; presented findings to stakeholders.

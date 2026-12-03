@@ -1,0 +1,5 @@
+Candidate 16
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Electronics Intern. Worked on projects involving Power BI, Embedded C, Linux.
+Skills: Power BI, Embedded C, Linux, statistics, Python, Java, communication, Tableau, scikit-learn, pandas, Azure, Excel, React.
+Projects: Built an end-to-end project using React and Power BI; presented findings to stakeholders.

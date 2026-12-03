@@ -1,0 +1,5 @@
+Candidate 15
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving scikit-learn, CSS, Tableau.
+Skills: scikit-learn, CSS, Tableau, Photoshop, statistics, Python, ETL, Java, pandas, Embedded C, AWS.
+Projects: Built an end-to-end project using AWS and scikit-learn; presented findings to stakeholders.

@@ -1,0 +1,21 @@
+candidate,text_similarity,skill_coverage,matched,missing,final_score,rank
+candidate_08,0.136,0.708,"aws, data visualization, excel, machine learning, power bi, python, scikit-learn, sql","azure, communication, etl, pandas, statistics",0.778,1
+candidate_13,0.133,0.708,"aws, data visualization, etl, machine learning, pandas, power bi, scikit-learn, sql, statistics","azure, communication, excel, python",0.77,2
+candidate_01,0.12,0.708,"communication, data visualization, etl, excel, machine learning, pandas, power bi, scikit-learn, sql","aws, azure, python, statistics",0.736,3
+candidate_18,0.128,0.5,"aws, azure, data visualization, excel, machine learning, power bi, scikit-learn","communication, etl, pandas, python, sql, statistics",0.632,4
+candidate_14,0.088,0.667,"azure, communication, data visualization, machine learning, pandas, power bi, sql, statistics","aws, etl, excel, python, scikit-learn",0.629,5
+candidate_05,0.154,0.333,"aws, communication, data visualization, machine learning, pandas","azure, etl, excel, power bi, python, scikit-learn, sql, statistics",0.6,6
+candidate_16,0.079,0.625,"azure, communication, excel, pandas, power bi, python, scikit-learn, statistics","aws, data visualization, etl, machine learning, sql",0.58,7
+candidate_07,0.065,0.667,"aws, azure, communication, etl, machine learning, pandas, python, sql, statistics","data visualization, excel, power bi, scikit-learn",0.569,8
+candidate_19,0.093,0.542,"aws, data visualization, etl, machine learning, pandas, power bi, statistics","azure, communication, excel, python, scikit-learn, sql",0.567,9
+candidate_06,0.082,0.583,"data visualization, etl, excel, pandas, python, scikit-learn, sql","aws, azure, communication, machine learning, power bi, statistics",0.563,10
+candidate_02,0.077,0.542,"aws, data visualization, excel, machine learning, python, sql","azure, communication, etl, pandas, power bi, scikit-learn, statistics",0.525,11
+candidate_04,0.107,0.333,"communication, data visualization, excel, scikit-learn, statistics","aws, azure, etl, machine learning, pandas, power bi, python, sql",0.478,12
+candidate_17,0.079,0.375,"azure, machine learning, power bi, python","aws, communication, data visualization, etl, excel, pandas, scikit-learn, sql, statistics",0.43,13
+candidate_15,0.064,0.417,"aws, etl, pandas, python, scikit-learn, statistics","azure, communication, data visualization, excel, machine learning, power bi, sql",0.416,14
+candidate_10,0.062,0.25,"aws, azure, data visualization, etl, scikit-learn","communication, excel, machine learning, pandas, power bi, python, sql, statistics",0.311,15
+candidate_20,0.049,0.208,"etl, power bi, scikit-learn","aws, azure, communication, data visualization, excel, machine learning, pandas, python, sql, statistics",0.252,16
+candidate_03,0.04,0.208,"machine learning, power bi","aws, azure, communication, data visualization, etl, excel, pandas, python, scikit-learn, sql, statistics",0.229,17
+candidate_09,0.05,0.125,"aws, azure, scikit-learn","communication, data visualization, etl, excel, machine learning, pandas, power bi, python, sql, statistics",0.205,18
+candidate_11,0.052,0.083,"aws, etl","azure, communication, data visualization, excel, machine learning, pandas, power bi, python, scikit-learn, sql, statistics",0.185,19
+candidate_12,0.044,0.083,machine learning,"aws, azure, communication, data visualization, etl, excel, pandas, power bi, python, scikit-learn, sql, statistics",0.164,20

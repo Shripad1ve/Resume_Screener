@@ -1,0 +1,5 @@
+Candidate 13
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving data visualization, Power BI, ETL.
+Skills: data visualization, Power BI, ETL, statistics, machine learning, pandas, AWS, Docker, scikit-learn, Java, SQL, Photoshop.
+Projects: Built an end-to-end project using Photoshop and data visualization; presented findings to stakeholders.

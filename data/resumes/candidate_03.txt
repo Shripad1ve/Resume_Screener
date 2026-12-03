@@ -1,0 +1,5 @@
+Candidate 03
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving Verilog, HTML, MATLAB.
+Skills: Verilog, HTML, MATLAB, C++, Power BI, machine learning.
+Projects: Built an end-to-end project using machine learning and Verilog; presented findings to stakeholders.

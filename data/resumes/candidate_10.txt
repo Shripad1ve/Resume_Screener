@@ -1,0 +1,5 @@
+Candidate 10
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving Linux, AWS, ETL.
+Skills: Linux, AWS, ETL, data visualization, Tableau, Azure, scikit-learn, Verilog.
+Projects: Built an end-to-end project using Verilog and Linux; presented findings to stakeholders.

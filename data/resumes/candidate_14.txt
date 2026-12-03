@@ -1,0 +1,5 @@
+Candidate 14
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Software Intern. Worked on projects involving pandas, Azure, Tableau.
+Skills: pandas, Azure, Tableau, communication, machine learning, React, data visualization, Power BI, Java, SQL, statistics, Photoshop.
+Projects: Built an end-to-end project using Photoshop and pandas; presented findings to stakeholders.

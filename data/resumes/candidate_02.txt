@@ -1,0 +1,5 @@
+Candidate 02
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving AWS, Python, SQL.
+Skills: AWS, Python, SQL, Tableau, Excel, data visualization, HTML, machine learning, Verilog, React.
+Projects: Built an end-to-end project using React and AWS; presented findings to stakeholders.

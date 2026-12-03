@@ -1,0 +1,5 @@
+Candidate 08
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Business Analyst Intern. Worked on projects involving Excel, Python, data visualization.
+Skills: Excel, Python, data visualization, SQL, scikit-learn, Java, MATLAB, Docker, machine learning, AWS, Embedded C, Power BI.
+Projects: Built an end-to-end project using Power BI and Excel; presented findings to stakeholders.

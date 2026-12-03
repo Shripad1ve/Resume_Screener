@@ -1,0 +1,5 @@
+Candidate 19
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Data Analyst Intern. Worked on projects involving Tableau, React, AWS.
+Skills: Tableau, React, AWS, data visualization, ETL, Power BI, statistics, Photoshop, machine learning, Linux, HTML, pandas.
+Projects: Built an end-to-end project using pandas and Tableau; presented findings to stakeholders.

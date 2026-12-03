@@ -1,0 +1,5 @@
+Candidate 07
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving HTML, Tableau, Azure.
+Skills: HTML, Tableau, Azure, C++, machine learning, statistics, Python, Embedded C, communication, Java, SQL, pandas, AWS, ETL.
+Projects: Built an end-to-end project using ETL and HTML; presented findings to stakeholders.

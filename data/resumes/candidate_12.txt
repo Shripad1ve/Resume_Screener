@@ -1,0 +1,5 @@
+Candidate 12
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Electronics Intern. Worked on projects involving Photoshop, machine learning.
+Skills: Photoshop, machine learning.
+Projects: Built an end-to-end project using machine learning and Photoshop; presented findings to stakeholders.

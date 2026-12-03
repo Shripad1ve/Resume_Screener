@@ -1,0 +1,5 @@
+Candidate 05
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Data Analyst Intern. Worked on projects involving AWS, data visualization, communication.
+Skills: AWS, data visualization, communication, HTML, pandas, machine learning.
+Projects: Built an end-to-end project using machine learning and AWS; presented findings to stakeholders.

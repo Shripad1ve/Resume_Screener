@@ -1,0 +1,5 @@
+Candidate 04
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving scikit-learn, communication, Tableau.
+Skills: scikit-learn, communication, Tableau, statistics, React, Excel, C++, data visualization.
+Projects: Built an end-to-end project using data visualization and scikit-learn; presented findings to stakeholders.

@@ -1,0 +1,5 @@
+Data & Analytics Consultant (Graduate Trainee)
+We are looking for a graduate analyst to join our consulting analytics team. You will clean and analyse client data,
+write SQL queries, build Power BI dashboards, and use Python (pandas, scikit-learn) for statistical analysis and
+machine learning. Strong skills in Excel, statistics, data visualization and communication are required.
+Experience with cloud platforms such as AWS or Azure, ETL pipelines and storytelling with data is a plus.

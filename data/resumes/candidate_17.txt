@@ -1,0 +1,5 @@
+Candidate 17
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Research Assistant. Worked on projects involving machine learning, Power BI, Docker.
+Skills: machine learning, Power BI, Docker, Azure, Python.
+Projects: Built an end-to-end project using Python and machine learning; presented findings to stakeholders.

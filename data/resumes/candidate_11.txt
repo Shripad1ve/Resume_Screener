@@ -1,0 +1,5 @@
+Candidate 11
+Objective: Final-year B.Tech student seeking a graduate role.
+Experience: Data Analyst Intern. Worked on projects involving AWS, ETL, Tableau.
+Skills: AWS, ETL, Tableau, C++, Verilog, Docker.
+Projects: Built an end-to-end project using Docker and AWS; presented findings to stakeholders.
